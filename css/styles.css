@@ -506,7 +506,6 @@ h1 em { color: #bf6039; font-weight: 500; }
 .plan-card-featured > p:not(.card-label), .plan-card-featured li { color: #d7dfeb; }
 .plan-card ul { display: grid; gap: 8px; margin: 19px 0 0; padding: 16px 0 0; border-top: 1px solid var(--line); color: #536177; font-size: .78rem; list-style: none; }
 .plan-card-featured ul { border-color: rgba(244,235,221,.25); }
-.plan-card li::before { margin-right: 9px; color: var(--orange); content: "â€”"; }
 .product-closing {
   display: flex;
   min-height: 270px;
