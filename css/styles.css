@@ -2120,18 +2120,3 @@ h1 em { color: #bf6039; font-weight: 500; }
   .ecosystem-card-top { margin-bottom: 25px; }
   .ecosystem-note { margin-bottom: 24px; padding: 14px; }
 }
-.member-profile-carlos .member-profile-portrait {
-  background: transparent;
-  padding: 0;
-  border-radius: 16px;
-  overflow: hidden;
-}
-
-.member-profile-carlos .member-profile-portrait img {
-  display: block;
-  width: 100%;
-  max-width: 420px;
-  height: auto;
-  margin: 0 auto;
-  object-fit: contain;
-}
