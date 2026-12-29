@@ -51,7 +51,7 @@ La distribución de responsabilidades se ha diseñado para que cada integrante l
 - **Habilidades y fortalezas:** visión global del proyecto, capacidad de liderazgo, comprensión del producto tecnológico y atención al diseño de la experiencia de usuario.
 - **Intereses:** coordinación de la identidad de la startup, desarrollo de la solución tecnológica y creación de una interfaz comprensible y centrada en las personas.
 - **Responsabilidades:** definir la visión y las prioridades generales, supervisar las decisiones técnicas, orientar el diseño del producto y asegurar que la experiencia resulte clara y coherente con las necesidades de profesionales y usuarios.
-- **Justificación:**
+- **Justificación:** Laura asume los roles de CEO, CTO y responsable de UX/UI porque ha sido la encargada de impulsar la estructura inicial del proyecto y cuenta con mayor experiencia en el desarrollo web. Su capacidad para coordinar el equipo, tomar decisiones generales y comprender tanto los aspectos técnicos como visuales del producto la convierten en una figura adecuada para dirigir la startup. Además, su participación en la revisión de la aplicación y en el diseño de la experiencia de usuario permite mantener una visión global y asegurar que todas las partes del proyecto sigan una misma línea.
 
 ### Nicolás de Silva Plaza
 
@@ -59,7 +59,7 @@ La distribución de responsabilidades se ha diseñado para que cada integrante l
 - **Habilidades y fortalezas:** orientación al producto, planificación estratégica, organización del trabajo y capacidad para transformar objetivos en tareas ejecutables.
 - **Intereses:** definir qué debe ofrecer NexoMove, cómo se estructura su desarrollo y cómo se coordina su puesta en marcha dentro del alcance académico.
 - **Responsabilidades:** priorizar funcionalidades, mantener una definición clara del producto, ordenar los materiales necesarios, planificar el avance y coordinar la ejecución de las actividades.
-- **Justificación:**
+- **Justificación:** Nico desempeña los roles de CPO y COO porque sus habilidades de organización, planificación y orientación al producto encajan con las responsabilidades de estos puestos. Su función consiste en ayudar a definir las características y prioridades de NexoMove, así como organizar las tareas necesarias para desarrollar el proyecto. De esta manera, puede contribuir a que las ideas iniciales se conviertan en objetivos concretos y a que el trabajo del equipo avance de forma ordenada y coordinada.
 
 ### Carlos Ariel Narváez Ramos
 
@@ -67,7 +67,7 @@ La distribución de responsabilidades se ha diseñado para que cada integrante l
 - **Habilidades y fortalezas:** comunicación, posicionamiento de marca, planificación financiera, control de costes y valoración de la viabilidad económica.
 - **Intereses:** explicar el proyecto a usuarios e interesados, construir una imagen coherente de la startup y estudiar si el modelo propuesto puede mantenerse de forma realista.
 - **Responsabilidades:** diseñar la estrategia de comunicación y marketing, preparar el discurso de presentación, elaborar presupuestos básicos, controlar costes y analizar las modalidades de sostenibilidad propuestas.
-- **Justificación:**
+- **Justificación:** Carlos asume los roles de CMO y CFO porque sus intereses y habilidades están relacionados con la comunicación, la imagen de marca y la planificación económica. Estos puestos le permiten encargarse de cómo se presenta NexoMed Robotics al público, transmitir de forma clara la propuesta de valor de NexoMove y estudiar los recursos económicos necesarios para su desarrollo. Su perfil complementa el trabajo técnico y organizativo de los otros integrantes, aportando una perspectiva centrada en la comunicación y la viabilidad del proyecto.
 
 ## Tecnologías utilizadas
 
@@ -112,9 +112,41 @@ El mismo código habilita el botón de envío después de cargar la página y la
 - **Git y GitHub:** utilizados para controlar las versiones del proyecto, colaborar mediante cambios y conservar el historial del trabajo.
 
 ### Aprendizajes obtenidos
+Durante el desarrollo de esta práctica hemos aprendido a organizar y desarrollar una página web utilizando HTML, CSS y JavaScript, comprendiendo mejor la función de cada tecnología y cómo se pueden combinar para crear una aplicación funcional. También hemos adquirido experiencia trabajando con herramientas como Visual Studio Code, Live Server y GitHub, especialmente en la organización de archivos, el control de versiones y la colaboración dentro de un mismo repositorio.
 
-Durante el desarrollo hemos aprendido a estructurar una aplicación web completa a partir de tecnologías básicas. Con HTML hemos comprendido la importancia de la semántica, los enlaces relativos, la accesibilidad y la organización coherente de los contenidos. Con CSS hemos adquirido experiencia en variables, diseño responsive, maquetación con Flexbox y Grid, estados interactivos y mantenimiento de una identidad visual uniforme.
+Además, hemos aprendido la importancia de planificar el trabajo en equipo, repartir las responsabilidades y mantener una comunicación adecuada para conseguir integrar las diferentes partes del proyecto. Otro aprendizaje importante ha sido comprender que las herramientas de inteligencia artificial pueden facilitar el desarrollo y ayudar a resolver dudas, pero es necesario revisar sus respuestas y entender el código que se utiliza.
 
-Con JavaScript hemos practicado la selección de elementos, la gestión de eventos, la prevención del envío de formularios y la navegación entre páginas. También hemos aprendido a distinguir entre una demostración visual y una funcionalidad real: el formulario actual muestra el flujo de interacción, pero no envía ni almacena información.
+Por último, la práctica nos ha permitido conocer mejor el ámbito de la robótica médica y las tecnologías de asistencia, reflexionando sobre cómo pueden contribuir a la rehabilitación y sobre la importancia de aspectos como la seguridad, la accesibilidad, la privacidad y la supervisión profesional.
 
-Además, hemos aprendido a integrar diseño y desarrollo en un proyecto colaborativo, a dividir responsabilidades, a revisar la consistencia de varias páginas y a probar la interfaz desde el navegador. El principal aprendizaje técnico ha sido que una solución funcional puede construirse sin un framework complejo, siempre que se mantengan un HTML claro, un CSS organizado y un JavaScript sencillo y centrado en necesidades concretas.
+## Selección de socios y referentes del sector
+
+La sección "Socios y ecosistema" reúne empresas reales que trabajan en robótica médica, exoesqueletos y tecnologías de asistencia. Se han seleccionado por su relación con el propósito de NexoMove y porque permiten observar enfoques distintos de apoyo al movimiento:
+
+- **Hocoma:** su sistema Lokomat se centra en el entrenamiento robótico de la marcha. Es un referente especialmente cercano a NexoMove, ya que ayuda a contextualizar la asistencia de las extremidades inferiores en rehabilitación clínica.
+- **Wandercraft:** desarrolla Atalante X, un exoesqueleto para entrenamiento de la marcha. Su propuesta permite comparar decisiones de diseño y asistencia en dispositivos vestibles relacionados con el concepto de NexoMove.
+- **Myomo:** su órtesis MyoPro está orientada a la función motora de brazo y mano. Aunque no trabaja sobre la misma zona corporal que NexoMove, aporta una perspectiva complementaria sobre robótica vestible y asistencia funcional.
+- **Fourier:** su actividad en robótica de rehabilitación amplía la visión del ecosistema y permite considerar diferentes maneras de integrar estas tecnologías en programas de recuperación del movimiento.
+
+En conjunto, estos referentes aportan contexto sectorial, ejemplos para comparar soluciones y criterios que pueden orientar futuras decisiones de diseño, seguridad y usabilidad de la startup. No son socios reales de NexoMed Robotics: el proyecto es académico y no se afirma que exista colaboración, patrocinio ni relación comercial con estas empresas.
+
+## Descripción del trabajo realizado
+
+El trabajo se organizó de forma progresiva. En la fase inicial, Laura creó la estructura básica del repositorio y el esqueleto de la aplicación: la página principal, las carpetas del proyecto y las páginas que formarían el sitio. El repositorio separa la página de inicio (`index.html`) de las páginas secundarias, ubicadas en `public/`, y reúne los estilos, el código JavaScript y las imágenes en sus respectivas carpetas (`css/`, `js/` e `images/`).
+
+Una vez preparada esa base, distribuimos las páginas y tareas entre los integrantes teniendo en cuenta los roles asignados. Cada persona desarrolló las páginas que le correspondían y fue compartiendo sus avances en GitHub para integrar el trabajo en el repositorio común.
+
+Al finalizar la integración, Laura, como responsable de UX/UI, revisó el sitio para comprobar la coherencia visual y el funcionamiento general de las páginas. Tras esa revisión y los ajustes necesarios, desplegamos la aplicación web.
+
+## Problemas encontrados durante el desarrollo
+
+El principal reto organizativo fue coordinar los horarios del equipo, ya que cada integrante tenía otros compromisos y nos costó encontrar un momento común para empezar. Para solucionarlo, acordamos una fecha compartida para completar el trabajo. A partir de ese plazo, cada persona avanzó en sus tareas y organizó su tiempo para entregar su parte a tiempo.
+
+También nos resultó difícil comprobar la corrección del código porque el equipo todavía tenía poca experiencia con las tecnologías web utilizadas. Aunque recurrimos a herramientas de inteligencia artificial como apoyo, sus sugerencias no siempre eran fáciles de evaluar sin conocer bien el lenguaje. Laura, que tenía más experiencia en esta área, revisó el trabajo para detectar errores y ayudar a mantener la coherencia entre las páginas.
+
+## Conclusiones
+
+La práctica nos permitió desarrollar una propuesta web coherente para NexoMed Robotics y presentar el concepto de NexoMove, un exoesqueleto pensado para apoyar sesiones supervisadas de rehabilitación. El resultado cumple su objetivo como proyecto académico y recurso informativo, aunque no representa un dispositivo físico ni sustituye la necesidad de prototipos, pruebas y validación clínica.
+
+La colaboración del equipo hizo posible repartir el trabajo por páginas y responsabilidades, integrar las aportaciones en un repositorio común y revisar el sitio antes de publicarlo. Aunque coordinar los horarios fue un reto, acordar una fecha de entrega ayudó a organizar el trabajo y avanzar de forma autónoma sin perder el objetivo compartido.
+
+En lo técnico, optamos por una aplicación estática basada en HTML y CSS, con JavaScript limitado y sin frameworks ni servicios externos. Esta decisión mantuvo el proyecto sencillo y adecuado a su alcance, y nos permitió practicar la organización de archivos, el diseño responsive, la navegación y la integración mediante GitHub. Durante el proceso también aprendimos que las herramientas de inteligencia artificial pueden servir de apoyo, pero es importante comprender y revisar sus sugerencias. En conjunto, la práctica fortaleció nuestros conocimientos de desarrollo web y de trabajo colaborativo.
